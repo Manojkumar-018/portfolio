@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+    <style>
+        body{
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            height: 100vh;
+            align-items: center;
+            flex-direction: column;
+        }
+        h1{
+            margin-bottom: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>validation form</h1>
+    <form name="myForm" onsubmit="return validateForm()" novalidate>
+        <label for="username">Username :</label>
+        <input type="text" id="username" name="username" placeholder="Enter username" required minlength="3" maxlength="15">
+        <br><br>
+
+        <label for="age">Age :</label>
+        <input type="number" id="age" name="age" placeholder="Enter age" required min="18" max="120">
+        <br><br>
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" value="manoj@gmail.com" placeholder="Enter email" readonly required>
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Enter password" required minlength="6">
+        <br><br>
+
+        <label for="confirm">Confirm Password :</label>
+        <input type="password" id="confirm" name="confirm" placeholder="Confirm password" disabled>
+        <br><br>
+
+        <input type ="submit" value="Submit">
+    </form>
+
+</body>
+</html>
